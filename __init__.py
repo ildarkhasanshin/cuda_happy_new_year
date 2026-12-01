@@ -107,8 +107,6 @@ class Command:
         if btn_h_ != '':
             button_proc(btn_h_, BTN_SET_OVERLAY, self.get_days())
 
-        app_proc(PROC_SIDEPANEL_ACTIVATE, (self.title, True))
-
         res1 = self.get_msg()
         if res1:
             for i in res1:

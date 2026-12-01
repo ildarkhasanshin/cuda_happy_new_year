@@ -1,3 +1,6 @@
+2026.12.01
+[-] automatic activation of the panel at startup is disabled
+
 2026.11.26
 [+] param "wrap_width" in config
 [*] minor fixes
