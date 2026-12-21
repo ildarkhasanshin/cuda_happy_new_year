@@ -1,3 +1,6 @@
+2026.12.21
+[+] auto-update when you click on plugin's icon in sidebar (convenient when you haven’t closed cudatext for several days)
+
 2026.12.01
 [-] automatic activation of the panel at startup is disabled
 
