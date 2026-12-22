@@ -82,7 +82,10 @@ class Command:
         dlg_proc(self.h_dlg, DLG_CTL_PROP_SET, index=n, prop={
             'name': 'tree',
             'a_r': ('',']'),
-            'a_b': ('',']')
+            'a_b': ('',']'),
+            'on_focus_enter': self.update,
+            'on_focus_exit': self.update,
+            'on_select': self.update,
         })
 
         self.tree = dlg_proc(self.h_dlg, DLG_CTL_HANDLE, index=n)
